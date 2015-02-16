@@ -8,7 +8,7 @@
 
 * Aizu Online Judge: http://judge.u-aizu.ac.jp
 
-### 議事録
+### 勉強会メモ
 
 * [[1章 オンラインジャッジを活用しよう|chapter-1]]
 * [[2章 アルゴリズムと計算量|chapter-2]]
