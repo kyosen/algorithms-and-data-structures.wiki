@@ -3,6 +3,7 @@
 ### テキスト
 
 * プログラミングコンテスト攻略のためのアルゴリズムとデータ構造 [[Amazon](http://www.amazon.co.jp/dp/4839952957)]
+ * 正誤表 http://book.mynavi.jp/support/pc/5295/
 
 ### 参考資料
 
